@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="teach-me icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="64" cy="48" r="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FEF08A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- App icon base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Spark rays -->
+  <g stroke="#FEF9C3" stroke-width="4" stroke-linecap="round">
+    <line x1="64" y1="18" x2="64" y2="25"/>
+    <line x1="35" y1="30" x2="40" y2="35"/>
+    <line x1="93" y1="30" x2="88" y2="35"/>
+    <line x1="25" y1="56" x2="32" y2="56"/>
+    <line x1="103" y1="56" x2="96" y2="56"/>
+  </g>
+
+  <!-- Illuminated lightbulb -->
+  <path d="M64 32 C49.64 32 38 43.64 38 58 C38 66.8 42.4 74.6 49.2 79.3 C51.6 81 53 83.6 53 86.5 V88 H75 V86.5 C75 83.6 76.4 81 78.8 79.3 C85.6 74.6 90 66.8 90 58 C90 43.64 78.36 32 64 32 Z"
+        fill="#FFFFFF" fill-opacity="0.96"/>
+
+  <!-- Inner metaphor spark -->
+  <path d="M64 46 L67.2 54.8 L76 58 L67.2 61.2 L64 70 L60.8 61.2 L52 58 L60.8 54.8 Z"
+        fill="#EA580C"/>
+
+  <!-- Bulb base -->
+  <rect x="52" y="93" width="24" height="5.5" rx="2.75" fill="#FEF3C7"/>
+  <rect x="56" y="102" width="16" height="5.5" rx="2.75" fill="#FEF3C7" fill-opacity="0.85"/>
+</svg>

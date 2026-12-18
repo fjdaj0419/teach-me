@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/icon.svg" alt="teach-me icon" width="72" height="72" />
+</p>
+
 # Teach Me · 零基础比喻教学
 
 > **这是一个 WorkBuddy 技能，主要给 WorkBuddy 用。** 它内置的弹框（`AskUserQuestion`）、内联彩图与 h5 动画（`show_widget`）都是 WorkBuddy 提供的界面能力，在这里是完整体验。
